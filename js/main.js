@@ -23,10 +23,7 @@ const copy = {
     execLabel: 'Resumo executivo',
     execText:
       'Professor, formador, consultor e técnico com mais de 35 anos de atividade em informática, programação, competências digitais, coordenação pedagógica e gestão de infraestruturas TIC; conhecimentos técnicos reforçados com o curso de Especialização em Inteligência Artificial e Sistemas Inteligentes e formações técnicas em UX/UI Design e Marketing Digital e Business Strategy.',
-    aboutP1:
-      'Sou formador de informática, com experiência em ensino profissional, formação de adultos e competências digitais. Ao longo do meu percurso assumi, também, funções de coordenação pedagógica, gestão de infraestruturas TIC e acompanhamento de projetos, estágios e provas de aptidão profissional.',
-    aboutP2:
-      'As formações em Inteligência Artificial, UX/UI, Marketing Digital e Conteúdos Digitais para Autoaprendizagem (e-conteúdos) acompanham uma carreira marcada pela adaptação e pela vontade de continuar a aprender.',
+    execClose: 'Uma carreira marcada pela adaptação e pela vontade de continuar a aprender.',
     pillar1: 'Ensino & Formação',
     pillar1s: 'Aprendizagem que se aplica.',
     pillar2: 'Tecnologia',
@@ -36,9 +33,9 @@ const copy = {
     pillar4: 'Inovação',
     pillar4s: 'IA, UX/UI e e-learning.',
     stat1: 'anos de experiência profissional.',
-    stat2: 'de formação em UX/UI Design.',
-    stat3: 'de formação em Marketing Digital.',
-    stat4: 'Especialização em IA · 2006.',
+    stat2: 'de formação profissional em UX/UI Design.',
+    stat3: 'de formação profissional em Digital Marketing & Business Strategy.',
+    stat4: 'de atividade formativa em e-learning (2022/2026).',
     careerKicker: 'O meu percurso',
     careerTitle: 'Muitas salas.<br>Uma única missão.',
     careerLead: '',
@@ -66,7 +63,7 @@ const copy = {
     focusTag4: 'Inteligência Artificial',
     focusTag5: 'UX/UI Design',
     focusTag6: 'e-Learning & e-Conteúdos',
-    focusTag7: 'Business Intelligence',
+    focusTag7: 'Redes de Computadores',
     focusTag8: 'Multimédia & TIC',
     contactKicker: 'Vamos conversar',
     contactTitle: 'O próximo projeto<br>começa numa conversa.',
@@ -78,14 +75,17 @@ const copy = {
     traceHint: 'Falta o teu traço — desenha aqui.',
     traceDone: 'Boa! Agora falta só dizeres olá.',
     traceClear: 'Recomeçar',
+    stepNote: 'Inspirado no Zentangle: um padrão, quatro passos, um traço de cada vez.',
     evoKicker: 'Percurso tecnológico',
     evoTitle: 'Do COBOL ao .NET.',
+    // Cada paragem: [ano, nome, nota]. A nota pode ser um texto ou uma lista de linhas:
+    //   ['2006', 'AI', ['Primeira linha.', 'Segunda linha.', 'Terceira linha.']],
     evo: [
-      ['1989', 'COBOL', 'Programação em COBOL na CPCsi: aplicações de gestão de pessoal e de balanço social.'],
+      ['1989', 'COBOL', 'Programação em COBOL na CPCsi: aplicações de "gestão de pessoal" e de "balanço social".'],
       ['2002', 'Visual Basic', 'Formador do curso de Programação em Visual Basic (103 h) no DECEL, em São João da Madeira.'],
       ['2006', 'IA', 'Especialização em Inteligência Artificial e Sistemas Inteligentes na FEUP.'],
       ['2021', 'UX/UI', 'Formação de 950 horas em UX/UI Design no Cesae Digital.'],
-      ['2022', 'No-Code & BI', 'e-Formador de Programação Visual No-Code e Business Intelligence no IEFP Viseu.'],
+      ['2022', 'No-Code', 'e-Formador de Programação Visual No-Code no IEFP Viseu.'],
       ['2024', 'Web', 'e-Formador de Programação Web no âmbito do programa Jovem + Digital.'],
       ['2026', '.NET', 'e-Formador de Programação .NET no âmbito do programa Jovem + Digital.'],
     ],
@@ -121,12 +121,16 @@ const copy = {
         'IEFP Leiria · 30 horas + 30 horas · Julho e Agosto de 2024',
       ],
       [
-        'Especialização e-Formador & Formação Pedagógica Inicial de Formadores',
-        'IEFP Viseu (60 h · Fev.–Mai. 2022) e IEFP Rio Meão (1994)',
+        'Especialização e-Formador',
+        'IEFP Viseu · 60 horas · Fevereiro a Maio de 2022',
       ],
       [
         'Profissionalização em Serviço na Área de Informática',
         'Universidade de Aveiro · Ano letivo 1997/1998',
+      ],
+      [
+        'Formação Pedagógica Inicial de Formadores',
+        'IEFP Rio Meão · Fevereiro e Março de 1994',
       ],
     ],
     technical: [
@@ -171,9 +175,9 @@ const copy = {
       {
         cat: 'training',
         date: '2022–2024',
-        title: 'e-Formador — Programação, No-Code, Business Intelligence, Competências Digitais',
+        title: 'e-Formador — Programação tradicional, Programação No-Code, Competências Digitais',
         org: '',
-        body: 'IEFP Viseu · EFA PRO e Jovem + Digital (regime FaD).<br>Ações em regime de formação à distância nas áreas de Programador de Informática (nível 4), Programação Visual No-Code, Business Intelligence, Sistemas Operativos e Bases de Dados e Proficiência Digital (níveis básico, intermédio e avançado).',
+        body: 'IEFP Viseu · EFA PRO e Jovem + Digital (regime FaD).<br>Ações em regime de formação à distância nas áreas de Programador de Informática (nível 4), Programação Visual No-Code, Sistemas Operativos e Bases de Dados e várias ações de Proficiência Digital (níveis básico, intermédio e avançado).',
         tag: 'Formação profissional',
       },
       {
@@ -242,10 +246,7 @@ const copy = {
     execLabel: 'Executive summary',
     execText:
       'Teacher, trainer, consultant and technician with over 35 years of experience in computing, programming, digital skills, pedagogical coordination and ICT infrastructure management; technical expertise reinforced by a Specialization course in Artificial Intelligence and Intelligent Systems and technical training in UX/UI Design, Digital Marketing and Business Strategy.',
-    aboutP1:
-      'I am an IT trainer with experience in vocational education, adult training and digital skills. Throughout my career, I have also taken on roles in pedagogical coordination, ICT infrastructure management and the supervision of projects, internships and final professional aptitude projects (PAP).',
-    aboutP2:
-      'Training in Artificial Intelligence, UX/UI, Digital Marketing and Digital Content for Self-Learning (e-content) accompanies a career shaped by adaptability and a willingness to keep learning.',
+    execClose: 'A career shaped by adaptability and a willingness to keep learning.',
     pillar1: 'Teaching & Training',
     pillar1s: 'Learning put into practice.',
     pillar2: 'Technology',
@@ -255,9 +256,9 @@ const copy = {
     pillar4: 'Innovation',
     pillar4s: 'AI, UX/UI & e-learning.',
     stat1: 'years of professional experience.',
-    stat2: 'of UX/UI Design training.',
-    stat3: 'of Digital Marketing training.',
-    stat4: 'Specialization in AI · 2006.',
+    stat2: 'of professional training in UX/UI Design.',
+    stat3: 'of professional training in Digital Marketing & Business Strategy.',
+    stat4: 'of e-learning training activity (2022/2026).',
     careerKicker: 'My career',
     careerTitle: 'Many classrooms.<br>One purpose.',
     careerLead: '',
@@ -285,7 +286,7 @@ const copy = {
     focusTag4: 'Artificial Intelligence',
     focusTag5: 'UX/UI Design',
     focusTag6: 'e-Learning & e-Content',
-    focusTag7: 'Business Intelligence',
+    focusTag7: 'Computer Networks',
     focusTag8: 'Multimedia & ICT',
     contactKicker: 'Let’s talk',
     contactTitle: 'The next project<br>starts with a conversation.',
@@ -297,14 +298,15 @@ const copy = {
     traceHint: 'Your stroke is missing — draw here.',
     traceDone: 'Nice! Now just say hello.',
     traceClear: 'Start over',
+    stepNote: 'Inspired by Zentangle: one pattern, four steps, one stroke at a time.',
     evoKicker: 'Technology journey',
     evoTitle: 'From COBOL to .NET.',
     evo: [
-      ['1989', 'COBOL', 'COBOL programming at CPCsi: personnel management and social balance sheet applications.'],
+      ['1989', 'COBOL', 'COBOL programming at CPCsi: "personnel management" and "social balance sheet" applications.'],
       ['2002', 'Visual Basic', 'Trainer on the Visual Basic Programming course (103 h) at DECEL, São João da Madeira.'],
       ['2006', 'AI', 'Specialization in Artificial Intelligence and Intelligent Systems at FEUP.'],
       ['2021', 'UX/UI', '950-hour training in UX/UI Design at Cesae Digital.'],
-      ['2022', 'No-Code & BI', 'e-Trainer in Visual No-Code Programming and Business Intelligence at IEFP Viseu.'],
+      ['2022', 'No-Code', 'e-Trainer in Visual No-Code Programming at IEFP Viseu.'],
       ['2024', 'Web', 'e-Trainer in Web Programming under the Jovem + Digital programme.'],
       ['2026', '.NET', 'e-Trainer in .NET Programming under the Jovem + Digital programme.'],
     ],
@@ -340,12 +342,16 @@ const copy = {
         'IEFP Leiria · 30 hours + 30 hours · July and August 2024',
       ],
       [
-        'e-Trainer Specialization & Initial Pedagogical Training for Trainers',
-        'IEFP Viseu (60 h · Feb.–May 2022) and IEFP Rio Meão (1994)',
+        'e-Trainer Specialization',
+        'IEFP Viseu · 60 hours · February to May 2022',
       ],
       [
         'In-Service Teacher Qualification in Computer Science',
         'University of Aveiro · Academic year 1997/1998',
+      ],
+      [
+        'Initial Pedagogical Training for Trainers',
+        'IEFP Rio Meão · February and March 1994',
       ],
     ],
     technical: [
@@ -390,9 +396,9 @@ const copy = {
       {
         cat: 'training',
         date: '2022–2024',
-        title: 'e-Trainer — Programming, No-Code, Business Intelligence, Digital Skills',
+        title: 'e-Trainer — Traditional Programming, No-Code Programming, Digital Skills',
         org: '',
-        body: 'IEFP Viseu · EFA PRO and Jovem + Digital (distance learning).<br>Distance training courses in the areas of Computer Programmer (Level 4), Visual No-Code Programming, Business Intelligence, Operating Systems and Databases, and Digital Proficiency (basic, intermediate and advanced levels).',
+        body: 'IEFP Viseu · EFA PRO and Jovem + Digital (distance learning).<br>Distance training courses in the areas of Computer Programmer (Level 4), Visual No-Code Programming, Operating Systems and Databases, and several Digital Proficiency courses (basic, intermediate and advanced levels).',
         tag: 'Vocational training',
       },
       {
@@ -664,7 +670,16 @@ function renderEvo(lang) {
           `<button type="button" class="evo-stop${i === evoSel ? ' sel' : ''}" data-i="${i}" aria-pressed="${i === evoSel}"><span class="evo-year">${year}</span><span class="evo-name">${name}</span></button>`
       )
       .join('');
-  document.querySelector('#evoNote').textContent = list[evoSel][2];
+  // a nota pode ser um texto simples ou uma lista de linhas: ['linha 1', 'linha 2', ...]
+  const lines = [].concat(list[evoSel][2] ?? '');
+  document.querySelector('#evoNote').replaceChildren(
+    ...lines.map((text) => {
+      const line = document.createElement('span');
+      line.className = 'evo-line';
+      line.textContent = text;
+      return line;
+    })
+  );
   updateEvo();
 }
 
@@ -814,8 +829,14 @@ function stepOutHTML(cat) {
     }
     s4 += `M${x} 38V44`;
   }
-  const nums = [1, 2, 3, 4].map((n, i) => `<text class="n${n}" x="${4 + i * 12}" y="9">${n}</text>`).join('');
-  return `<svg class="stepout" viewBox="0 0 240 46" aria-hidden="true">${nums}<path class="s1" pathLength="1" d="M4 34H236"/><path class="s2" pathLength="1" d="${s2}"/><path class="s3" pathLength="1" d="${s3}"/><path class="s4" pathLength="1" d="${s4}"/></svg>`;
+  const num = (n, x, y, leader = '') =>
+    `<g class="n n${n}"><text x="${x}" y="${y}" text-anchor="${n === 1 ? 'start' : 'middle'}">${n}</text>${leader}</g>`;
+  const nums =
+    num(1, -10, 37) + // ao lado do início da linha
+    num(2, 18, 8, '<line x1="18" y1="10.5" x2="18" y2="13"/>') + // por cima do 1.º motivo
+    num(3, 47, 8, '<line x1="47" y1="10.5" x2="47" y2="20"/>') + // aponta ao pormenor interior do 2.º motivo
+    num(4, 18, 54); // por baixo do 1.º traço
+  return `<svg class="stepout" viewBox="-12 0 252 56" aria-hidden="true">${nums}<path class="s1" pathLength="1" d="M4 34H236"/><path class="s2" pathLength="1" d="${s2}"/><path class="s3" pathLength="1" d="${s3}"/><path class="s4" pathLength="1" d="${s4}"/></svg><small class="stepnote">${copy[current].stepNote}</small>`;
 }
 
 /* ===== Azulejo final: o visitante deixa o seu traço e é levado ao contacto ===== */
@@ -854,5 +875,13 @@ document.querySelector('#traceClear').addEventListener('click', () => {
   trace.querySelectorAll('path').forEach((p) => p.remove());
   setTraceHint('traceHint');
 });
+
+/* A frase do step-out aparece só na primeira vez que se abre um cargo */
+let stepNoteShown = false;
+document.querySelector('#timeline').addEventListener('toggle', (e) => {
+  if (stepNoteShown || !e.target.open) return;
+  stepNoteShown = true;
+  e.target.querySelector('.stepnote').classList.add('show');
+}, true);
 
 render('pt');

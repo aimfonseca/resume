@@ -105,7 +105,7 @@ body.zt-classic .mark {
   display: flex;
   align-items: center;
   gap: 20px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 800;
 }
 .navlinks a { text-decoration: none; color: #263147; position: relative; }
@@ -293,16 +293,14 @@ h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; letter-spacing: -0.06
   margin-bottom: 6px;
 }
 .exec-summary p { margin: 0; font-size: 15px; color: #252e42; }
+.exec-summary .exec-close { margin-top: 8px; font-weight: 700; color: var(--blue); }
 
-.about-grid, .education-grid, .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-.about-main, .edu-card, .job, .stat { background: var(--white); border: var(--b); }
-.about-main, .edu-card { border-radius: 20px 10px 20px 12px; padding: 30px; }
-.about-main { box-shadow: 6px 6px 0 var(--yellow); }
-.about-main p { font-size: 17px; color: #252e42; margin: 0 0 18px; }
-.about-main p:last-child { margin-bottom: 0; }
+.education-grid, .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.edu-card, .job, .stat { background: var(--white); border: var(--b); }
+.edu-card { border-radius: 20px 10px 20px 12px; padding: 30px; }
 
 /* Pilares & Estatísticas */
-.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .pillar {
   background: var(--blue);
   color: var(--white);
@@ -393,7 +391,7 @@ h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; letter-spacing: -0.06
 .language b { font-size: 12px; color: var(--blue); text-align: right; }
 .lang-note { font-size: 11px; color: var(--muted); margin: 14px 0 0; }
 
-.specialty-panel { margin-top: 22px; }
+.specialty-panel { margin-top: 0; }
 .specialty-tags { margin-top: 16px; }
 .specialty-tags span { background: var(--blue); color: var(--white); border: 1.5px solid var(--blue2); box-shadow: 2px 2px 0 var(--blue2); }
 .specialty-tags span.tag-accent { background: var(--yellow); color: var(--blue2); font-weight: 900; }
@@ -443,6 +441,7 @@ h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; letter-spacing: -0.06
 
 /* Responsivo */
 @media (max-width: 900px) {
+  .pillars { grid-template-columns: 1fr 1fr; }
   .navlinks { display: none; }
   .mobile-controls { display: flex; }
 }
@@ -456,7 +455,7 @@ h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; letter-spacing: -0.06
   .section { padding: 74px 20px; }
   .section-head { display: block; }
   .section-intro { margin-top: 18px; }
-  .about-grid, .education-grid, .contact-inner { grid-template-columns: 1fr; }
+  .education-grid, .contact-inner { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr 1fr; }
   .job summary { grid-template-columns: 90px 1fr 28px; padding: 18px 16px; gap: 12px; }
   .date { font-size: 11px; }
@@ -532,7 +531,7 @@ body.zt-classic .hero-doodles path { stroke: var(--yellow); }
 body.zt-classic .orbit-card { background: linear-gradient(150deg, #2d2a24, #15130f); box-shadow: none; }
 body.zt-classic .footer { background: #0e0d0b; color: #cfc6af; }
 /* moldura dupla de "azulejo" em vez de sombras */
-body.zt-classic :is(.about-main, .edu-card, .stat, .job, .pillar) { box-shadow: none; outline: 1px solid var(--blue2); outline-offset: 4px; }
+body.zt-classic :is(.edu-card, .stat, .job, .pillar) { box-shadow: none; outline: 1px solid var(--blue2); outline-offset: 4px; }
 /* cada categoria tem o seu padrão */
 body.zt-classic .job[data-cat="training"] { --tg: var(--t1); }
 body.zt-classic .job[data-cat="school"] { --tg: var(--t2); }
@@ -609,3 +608,31 @@ body.zt-classic .trace-bar [data-t="traceDone"] { color: var(--blue2); backgroun
 .job[open] .stepout .s4, .job[open] .stepout .n4 { animation-delay: 1.8s; }
 @media (prefers-reduced-motion: reduce) { .job[open] .stepout * { animation-delay: 0s !important; } }
 @media print { .trace, .stepout { display: none !important; } }
+
+/* ===== Step-out: números junto de cada fase + frase final ===== */
+.stepout { width: 252px; height: 56px; }
+.stepout text { opacity: 1; }
+.job[open] .stepout text { animation: none; }
+.stepout .n { opacity: 0; }
+.job[open] .stepout .n { animation-name: fadeIn; animation-duration: 0.3s; animation-timing-function: ease; animation-fill-mode: forwards; }
+.stepout .n line { stroke: var(--muted); stroke-width: 0.8; }
+.stepnote { display: none; margin-top: 4px; font-size: 12px; font-style: italic; color: var(--muted); }
+.stepnote.show { display: block; opacity: 0; animation: fadeIn 0.6s ease 2.4s forwards; }
+@media (prefers-reduced-motion: reduce) { .stepnote.show { animation-delay: 0s !important; } }
+@media print { .stepnote { display: none !important; } }
+
+/* ===== Percurso tecnológico: nota com várias linhas ===== */
+.evo-line { display: block; }
+.evo-line + .evo-line { margin-top: 6px; }
+
+/* ===== Formação: grelha reorganizada ===== */
+.education-grid { grid-template-areas: "acad ped" "tech ped" "lang spec"; }
+.edu-academic { grid-area: acad; }
+.edu-pedagogical { grid-area: ped; }
+.edu-technical { grid-area: tech; }
+.edu-languages { grid-area: lang; }
+.specialty-panel { grid-area: spec; }
+@media (max-width: 780px) {
+  .education-grid { grid-template-areas: none; }
+  .education-grid > .edu-card { grid-area: auto; }
+}
